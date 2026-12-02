@@ -19,3 +19,8 @@ chrome.runtime.onMessage.addListener((message, sender, sendResponse) => {
   }
   return true // For an asynchronous response
 })
+
+// Opens the Options page instead of a popup (requires removing `action.default_popup`)
+// chrome.action.onClicked.addListener(() => {
+//   chrome.runtime.openOptionsPage(() => {})
+// })
