@@ -2,7 +2,7 @@
   "manifest_version": 3,
   "name": "Extension Template",
   "version": "1.0.0",
-  "description": "Extension Template Description.",
+  "description": "Extension Description.",
   "permissions": [
     "storage"
   ],
