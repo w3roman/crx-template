@@ -1,4 +1,4 @@
-# Extension Template
+# [Extension Template](https://github.com/w3roman/crx-template)
 
 - [Docs](#docs)
 - [Sources](#sources)
