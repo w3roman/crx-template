@@ -5,4 +5,12 @@
 
 Template for creating extensions.
 
-![Extension Template - Options and Popup](img/screenshots/1280x800/options-and-popup.png)
+<p align="center">
+  <img src="img/screenshots/640x400/640x400.png" alt="Extension Template - 640x400">
+</p>
+
+---
+
+<p align="center">
+  <img src="img/screenshots/1280x800/1280x800.png" alt="Extension Template - 1280x800">
+</p>
